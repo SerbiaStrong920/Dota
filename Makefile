@@ -5,11 +5,11 @@ TARGET = fork_example
 
 all: $(TARGET)
 
-$(TARGET): main.o
-	$(CC) $(CFLAGS) -o $(TARGET) main.o
+$(TARGET): code.o
+	$(CC) $(CFLAGS) -o $(TARGET) code.o
 
 main.o: main.c
-	$(CC) $(CFLAGS) -c main.c
+	$(CC) $(CFLAGS) -c code.c
 
 run: $(TARGET)
 	./$(TARGET)
